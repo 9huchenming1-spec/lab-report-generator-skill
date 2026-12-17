@@ -1,5 +1,12 @@
 # 实验报告生成 Skill
 
+> **In English:** An agent skill for generating lab reports that stay faithful to evidence.
+> Give it a Word template (.doc/.docx), the assignment brief, and your answer code;
+> it maps requirements -> code -> template sections -> verified results, fills the
+> template, and delivers a .docx (PDF on request). It distinguishes provided results,
+> actual runs, static analysis, and expected output, and asks instead of inventing
+> data or screenshots. Includes a reproducible demo, unit tests, and CI.
+
 根据用户上传的实验报告模板、实验题目与要求、答案代码，分析并生成符合模板的实验报告。
 报告中的实现描述、运行结果和结论需要能对应到用户源码或真实证据。
 
